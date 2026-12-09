@@ -1,0 +1,12 @@
+{
+  "test": "uv run --no-sources pytest -q tests",
+  "merge": "squash",
+  "risk": {
+    "high": [
+      ".github/**"
+    ],
+    "low": [
+      "README.md"
+    ]
+  }
+}
